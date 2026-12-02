@@ -5,7 +5,7 @@ partOfSpeech: insult
 ipa:
 etymology:
   - "[[Owo]]"
-  - "[[ri]]"
+  - "[[-ri]]"
 aliases:
   - disappointment
   - disappointment of a being

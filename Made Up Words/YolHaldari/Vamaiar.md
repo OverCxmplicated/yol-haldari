@@ -6,7 +6,7 @@ ipa:
 etymology:
   - "[[Va]]"
   - "[[Mai]]"
-  - "[[ar]]"
+  - "[[-ar]]"
 aliases:
   - Boring
   - mundane

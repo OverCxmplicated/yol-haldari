@@ -5,7 +5,7 @@ partOfSpeech: insult
 ipa:
 etymology:
   - "[[Aur]]"
-  - "[[im]]"
+  - "[[-im]]"
 aliases:
 ---
 #insult #composite 

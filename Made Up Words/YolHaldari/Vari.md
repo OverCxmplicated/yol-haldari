@@ -5,7 +5,7 @@ partOfSpeech: insult
 ipa:
 etymology:
   - "[[Va]]"
-  - "[[ri]]"
+  - "[[-ri]]"
 aliases:
   - loner
   - outcast

@@ -5,7 +5,7 @@ partOfSpeech: noun
 ipa:
 etymology:
   - "[[Bi]]"
-  - "[[-ith]]"
+  - "[[ith]]"
 aliases:
   - Name
   - Signature
