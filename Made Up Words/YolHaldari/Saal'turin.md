@@ -5,9 +5,9 @@ partOfSpeech: noun, composite
 ipa:
 etymology:
   - "[[Saa]]"
-  - "[[-l]]"
+  - "[[l]]"
   - "[[Tur]]"
-  - "[[-in]]"
+  - "[[in]]"
 aliases:
   - alchemy
 ---
